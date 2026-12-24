@@ -1,1 +1,1 @@
-# easy-code-liberi
+# easy-code-js-liberi
