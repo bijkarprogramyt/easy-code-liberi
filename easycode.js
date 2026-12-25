@@ -1,10 +1,3 @@
-console.warn(
-  "%c⚠️ EasyCodeJS%c Array indexing like [0] has been officially removed from the '$' class selector. If you need index access (e.g., [0], [1], [2]...), please use $class() instead.",
-  "background: #ffcc00; color: #000; font-weight: bold; padding: 2px 6px; border-radius: 3px;",
-  "color: #ff9900; font-weight: bold;"
-);
-
-
 // html $ selector  
 
 function $(selector) {
@@ -53,7 +46,7 @@ function renderHTML(tag) {
   return HtmlElement;
 }
 
-// createInputMethod (=> new <=)
+// createInputMethod 
 
 function createInput(createInputValue){
   var createInputBtn = document.createElement("input");
@@ -344,14 +337,14 @@ HTMLElement.prototype.inText = function(quickCssValue){
   return this;
 }
 
-// set opacity method (=> new <=)
+// set opacity method
 
 HTMLElement.prototype.setOpacity = function(setOpacityValue){
   this.style.opacity = setOpacityValue;
   return this;
 }
 
-// set on click method (=> new <=)
+// set on click method 
 
 HTMLElement.prototype.setOnClick = function(setOnClickValue) {
   this.onclick = setOnClickValue;
@@ -373,14 +366,14 @@ HTMLElement.prototype.openFile = function(openFileValue) {
   this.type = "files";
 }
 
-// set text type method (=> new <=)
+// set text type method 
 
 HTMLElement.prototype.setType = function(setTypeValue) {
   this.type = setTypeValue;
   return this;
 }
 
-// set acsept method (=> new <=)
+// set acsept method 
 
 HTMLElement.prototype.setAcsept = function(setAcseptValue) {
   this.acsept = setAcseptValue;
@@ -416,6 +409,11 @@ HTMLElement.prototype.setBorderRadiusPx = function(setBorderRadiusPxValue) {
   this.style.borderRadius = typeof setBorderRadiusPxValue == "number" ? setBorderRadiusPxValue + "px" : setBorderRadiusPxValue;
   return this;
 }
+// spacss letter px (=> new <=)
+HTMLElement.prototype.spaceLetterPx = function(spaceLetterPxValue){
+  this.style.letterSpacing = typeof spaceLetterPxValue == "number" ? spaceLetterPxValue + "px" : spaceLetterPxValue;
+  return this;
+}
 // set width and height method 
 
 HTMLElement.prototype.sizeWh = HTMLElement.prototype.setSize;
@@ -432,6 +430,10 @@ HTMLElement.prototype.setCenterAlign = HTMLElement.prototype.centerAlign;
 
 HTMLElement.prototype.setFontWeight = HTMLElement.prototype.setTextWeight;
 
+// set text contain (=> new <=)
+HTMLElement.prototype.setTextContain = HTMLElement.prototype.setTextElement;
+// letters spacing px (=> new <=)
+HTMLElement.prototype.letterSpacingPx = HTMLElement.prototype.spaceLetterPx;
 // new function keyword 
 
 // easycode.js में सबसे ऊपर जोड़ दो
